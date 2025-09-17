@@ -1,0 +1,40 @@
+{
+  "product": [
+    {
+      "id": 1,
+      "image": "https://imgd.aeplcdn.com/370x208/n/cw/ec/40432/scorpio-n-exterior-right-front-three-quarter-2.png?isig=0&q=80",
+      "title": "Mahindra Scorpio N",
+      "price": 1049.99
+    },
+    {
+      "id": 2,
+      "image": "https://imgd.aeplcdn.com/370x208/n/cw/ec/124839/thar-roxx-exterior-right-front-three-quarter-26.png?isig=0&q=80",
+      "title": "Mahindra Thar Roxx",
+      "price": 1339.99
+    },
+    {
+      "id": 3,
+      "image": "https://imgd.aeplcdn.com/370x208/n/cw/ec/124839/thar-roxx-exterior-right-front-three-quarter-26.png?isig=0&q=80",
+      "title": "Mahindra BE 6",
+      "price": 1229.99
+    },
+    {
+      "id": 4,
+      "image": "https://imgd.aeplcdn.com/370x208/n/cw/ec/39345/tiago-exterior-right-front-three-quarter-32.jpeg?isig=0&q=80",
+      "title": "Tata Tiago",
+      "price": 1099.99
+    },
+    {
+      "id": 5,
+      "image": "https://imgd.aeplcdn.com/370x208/n/cw/ec/174423/sonet-exterior-right-front-three-quarter-11.jpeg?isig=0&q=80",
+      "title": "Kia Sonet",
+      "price": 759.99
+    },
+    {
+      "id": 6,
+      "image": "https://imgd.aeplcdn.com/370x208/n/cw/ec/142515/elevate-exterior-right-front-three-quarter-28.jpeg?isig=0&q=80",
+      "title": "Honda Elevate",
+      "price": 499.99
+    }
+  ]
+}
